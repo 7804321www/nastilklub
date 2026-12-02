@@ -1,0 +1,13 @@
+{
+  "name": "nastolklub",
+  "version": "1.0.0",
+  "description": "НастолКлуб — вебсервіс для організації зустрічей гравців у настільні ігри",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "test": "node --no-warnings --test test.js"
+  },
+  "license": "MIT"
+}
