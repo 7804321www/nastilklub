@@ -1,4 +1,4 @@
-// Клієнт НастолКлубу: односторінковий застосунок на чистому JavaScript.
+// Клієнт «Настільного клубу»: односторінковий застосунок на чистому JavaScript.
 const view = document.getElementById('view');
 const navEl = document.getElementById('nav');
 const toastEl = document.getElementById('toast');

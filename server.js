@@ -371,6 +371,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (dbPath !== ':memory:') fs.mkdirSync(path.dirname(dbPath), { recursive: true });
   const port = Number(process.env.PORT) || 3000;
   createServer(openDb(dbPath)).listen(port, () =>
-    console.log(`НастолКлуб запущено: http://localhost:${port}`)
+    console.log(`Настільний клуб запущено: http://localhost:${port}`)
   );
 }
